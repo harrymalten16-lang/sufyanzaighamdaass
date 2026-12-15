@@ -50,3 +50,9 @@
 .proof-item small{font-size:12px;line-height:1.45;margin-top:5px}
 @media(max-width:900px){.proof-grid{padding:30px 0;row-gap:24px}.proof-item{min-height:56px}.proof-item strong{font-size:13px}.proof-item small{font-size:11px}}
 @media(max-width:600px){.proof-grid{padding:26px 0;gap:22px 12px}.proof-item{gap:9px;min-height:52px}.proof-icon{font-size:23px}.proof-item strong{font-size:11px}.proof-item small{font-size:10px;line-height:1.35}}
+
+
+/* Use the supplied DaaS technology illustration in the precision section */
+.precision-visual-image{display:flex;align-items:center;justify-content:center;background:transparent;overflow:visible}
+.precision-visual-image img{display:block;width:100%;height:100%;max-width:100%;object-fit:contain;object-position:center}
+@media(max-width:800px){.precision-visual-image{height:clamp(280px,58vw,420px)}}
