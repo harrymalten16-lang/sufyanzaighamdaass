@@ -24,3 +24,19 @@
 .clean-service-cta .button{min-height:46px;font-size:11px;padding:0 18px}
 @media(max-width:900px){.clean-services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.clean-service-card{height:290px}.clean-service-cta{min-height:290px}}
 @media(max-width:600px){.clean-services{padding:62px 0}.clean-services-heading h2{font-size:34px}.clean-services-heading>p:last-child{font-size:14px}.clean-services-grid{grid-template-columns:1fr;gap:14px}.clean-service-card{height:300px}.clean-service-overlay{padding:22px}.clean-service-overlay h3{font-size:18px}.clean-service-overlay p{font-size:13px}.clean-service-cta{min-height:245px;padding:25px}}
+
+
+/* Visibility and readability refinement for the cleaning service cards */
+.clean-service-card{height:320px;background:#092b43}
+.clean-service-card:after{z-index:-1;background:linear-gradient(180deg,rgba(4,24,39,.12) 0%,rgba(4,24,39,.48) 42%,rgba(3,20,34,.96) 100%)}
+.clean-service-overlay{position:relative;z-index:1;height:100%;padding:25px 24px 23px;justify-content:flex-end}
+.clean-service-icon{flex:0 0 42px;width:42px;height:42px;margin-bottom:14px;font-size:25px}
+.clean-service-overlay h3{font-size:20px;line-height:1.28;font-weight:800;color:#fff;margin:0 0 10px;text-shadow:0 2px 8px rgba(0,0,0,.45)}
+.clean-service-overlay p{font-size:14px;line-height:1.55;font-weight:500;color:#fff;margin:0 0 17px;text-shadow:0 1px 5px rgba(0,0,0,.55);max-width:390px}
+.clean-service-overlay>a{position:relative;z-index:2;display:inline-flex;align-items:center;gap:7px;font-size:14px;line-height:1.4;font-weight:800;color:#fff;border-bottom:2px solid #fff;padding:0 0 4px;margin-top:0;text-shadow:0 1px 5px rgba(0,0,0,.5)}
+.clean-service-overlay>a span{margin-left:0}
+.clean-service-cta h3{font-size:21px;font-weight:800}
+.clean-service-cta p{font-size:15px;line-height:1.65;color:#435b6b}
+.clean-service-cta .button{font-size:13px;font-weight:800}
+@media(max-width:900px){.clean-service-card{height:320px}.clean-service-cta{min-height:320px}}
+@media(max-width:600px){.clean-service-card{height:320px}.clean-service-overlay{padding:23px}.clean-service-overlay h3{font-size:20px}.clean-service-overlay p{font-size:14px}.clean-service-cta{min-height:250px}}
