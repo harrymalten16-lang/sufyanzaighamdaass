@@ -40,3 +40,13 @@
 .clean-service-cta .button{font-size:13px;font-weight:800}
 @media(max-width:900px){.clean-service-card{height:320px}.clean-service-cta{min-height:320px}}
 @media(max-width:600px){.clean-service-card{height:320px}.clean-service-overlay{padding:23px}.clean-service-overlay h3{font-size:20px}.clean-service-overlay p{font-size:14px}.clean-service-cta{min-height:250px}}
+
+
+/* Slightly enlarge the four-item service highlights strip */
+.proof-grid{padding:34px 0;gap:26px}
+.proof-item{gap:16px;padding-right:20px;min-height:58px}
+.proof-icon{font-size:30px;flex:0 0 auto}
+.proof-item strong{font-size:14px;line-height:1.35}
+.proof-item small{font-size:12px;line-height:1.45;margin-top:5px}
+@media(max-width:900px){.proof-grid{padding:30px 0;row-gap:24px}.proof-item{min-height:56px}.proof-item strong{font-size:13px}.proof-item small{font-size:11px}}
+@media(max-width:600px){.proof-grid{padding:26px 0;gap:22px 12px}.proof-item{gap:9px;min-height:52px}.proof-icon{font-size:23px}.proof-item strong{font-size:11px}.proof-item small{font-size:10px;line-height:1.35}}
