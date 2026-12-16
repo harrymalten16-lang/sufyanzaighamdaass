@@ -240,3 +240,25 @@
 .clean-service-cta .button{min-height:44px;border-radius:0;background:#123f5c;border-color:#123f5c;color:#fff;font-size:12px;padding:0 18px}
 @media(max-width:900px){.clean-services .container{width:calc(100% - 8%)}.clean-services-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.clean-service-card,.clean-service-cta{height:190px;min-height:190px}.clean-services-heading>p:last-child{font-size:23px}}
 @media(max-width:600px){.clean-services{padding:56px 0 62px}.clean-services .container{width:calc(100% - 36px)}.clean-services-heading{margin-bottom:28px}.clean-services-heading h2{font-size:30px;margin-bottom:17px}.clean-services-heading>p:last-child{font-size:17px;line-height:1.55}.clean-services-grid{grid-template-columns:1fr;gap:14px}.clean-service-card,.clean-service-cta{height:auto;min-height:165px}.clean-service-overlay{padding:22px}.clean-service-overlay h3{font-size:19px}.clean-service-overlay p{font-size:14px}.clean-service-cta{padding:22px}}
+
+
+/* Who We Serve: clean logo-wall inspired industry grid */
+.who-we-serve{padding:78px 0 88px;background:#f7f9fb}
+.who-we-serve .container{width:min(1490px,calc(100% - 13.2%));max-width:none}
+.who-serve-heading{margin:0 0 54px}
+.who-serve-heading .eyebrow{margin:0 0 10px;color:#354ff2;font-size:11px;font-weight:800;letter-spacing:1.5px}
+.who-serve-heading h2{margin:0;color:#172b70;font-family:var(--font-head);font-size:clamp(38px,4vw,58px);font-weight:800;line-height:1.1;letter-spacing:-1.8px}
+.who-serve-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.who-serve-card{height:156px;padding:22px 18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:13px;background:#fff;border:1px solid #d9dee5;border-radius:7px;text-align:center;box-shadow:0 2px 5px rgba(15,43,69,.025)}
+.who-serve-card strong{color:#173f59;font-family:var(--font-head);font-size:15px;font-weight:700;line-height:1.35}
+.serve-mark{width:49px;height:49px;display:grid;place-items:center;border-radius:14px;color:#fff;background:#123f5c;font-family:var(--font-head);font-size:23px;font-weight:800;letter-spacing:-1px}
+.serve-mark-commercial{background:#354ff2}
+.serve-mark-health{background:#a42a58;font-size:32px}
+.serve-mark-hospitality{background:#123f5c;font-family:Georgia,serif;font-size:31px}
+.serve-mark-construction{background:#b5264b;font-size:17px}
+.serve-mark-municipal{background:#1686ad}
+.serve-mark-sports{background:#6b368e}
+.serve-mark-industrial{background:#52677a}
+.serve-mark-energy{background:#33845e}
+@media(max-width:900px){.who-we-serve .container{width:calc(100% - 8%)}.who-serve-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.who-serve-heading{margin-bottom:36px}}
+@media(max-width:600px){.who-we-serve{padding:58px 0 64px}.who-we-serve .container{width:calc(100% - 36px)}.who-serve-heading h2{font-size:40px}.who-serve-grid{gap:12px}.who-serve-card{height:132px;padding:15px 10px;gap:9px}.serve-mark{width:42px;height:42px;font-size:20px}.who-serve-card strong{font-size:12px}}
