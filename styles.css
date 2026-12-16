@@ -162,3 +162,55 @@
 .top-concept-banner strong{font-size:10px;font-weight:900;letter-spacing:1.15px;color:#8a4b08}
 .top-concept-banner span{font-weight:600}
 @media(max-width:600px){.top-concept-banner{flex-direction:column;gap:2px;padding:7px 12px;font-size:10px}.top-concept-banner strong{font-size:9px}}
+
+
+/* Align the concept page with the live DaaS website's original visual identity */
+:root{--daas-navy:#123f5c;--daas-deep:#0c3552;--daas-blue:#354ff2;--daas-pale:#eaf0f4;--daas-text:#173f59}
+.site-header{height:92px;background:var(--daas-navy)}
+.brand-mark,.brand-sub{color:#fff}
+.primary-nav span{color:#fff}
+.nav-cta,.button-primary{background:var(--daas-blue);border-color:var(--daas-blue);color:#fff}
+.hero-powerwash{height:635px;min-height:635px;background:#163f59}
+.hero-powerwash .hero-image{background-image:url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2200&q=90");background-position:center 44%;background-size:cover}
+.hero-powerwash .hero-shade{background:linear-gradient(90deg,rgba(8,37,56,.76) 0%,rgba(8,37,56,.55) 48%,rgba(8,37,56,.16) 100%),linear-gradient(0deg,rgba(8,37,56,.18),transparent 45%)}
+.hero-powerwash .hero-inner{width:min(1540px,calc(100% - 12.5%));padding-top:0;padding-bottom:0;align-items:center}
+.hero-powerwash .hero-copy{width:72%;max-width:980px}
+.hero-category,.hero-benefits,.hero-drone-art{display:none!important}
+.hero-powerwash h1{font-size:clamp(48px,4.5vw,70px);font-weight:300;letter-spacing:1px;line-height:1.08;text-transform:uppercase;color:#fff;margin:0 0 20px;max-width:100%}
+.hero-powerwash h1 span{color:#fff}
+.hero-powerwash .hero-lead{font-size:clamp(21px,1.8vw,29px);font-weight:400;line-height:1.55;max-width:900px;margin:0 0 30px;color:#fff}
+.hero-powerwash .hero-actions{gap:18px}
+.hero-powerwash .button{height:54px;min-height:54px;border-radius:2px;padding:0 23px;font-size:15px;font-weight:600;letter-spacing:.1px}
+.hero-powerwash .hero-location-button{min-width:210px;justify-content:center;background:var(--daas-blue);border-color:var(--daas-blue)}
+.hero-powerwash .hero-location-button span{display:none}
+.hero-powerwash .hero-quote-button{min-width:205px;color:var(--daas-blue);background:#f2f5f7;border:2px solid var(--daas-blue)}
+.proof-strip-floating{margin-top:0;background:var(--daas-pale);padding:34px 0}
+.proof-strip-floating .proof-grid{background:transparent;border:0;box-shadow:none;border-radius:0;padding:8px 0;min-height:72px}
+.proof-strip-floating .proof-item{border-color:#d1dce4}
+.proof-strip-floating .proof-icon{background:transparent;color:var(--daas-blue)}
+.proof-strip-floating .proof-item strong{color:var(--daas-navy)}
+.clean-services{background:var(--daas-pale)}
+.clean-services-heading h2,.precision-copy h2{color:var(--daas-navy)}
+.clean-services-heading p:not(.eyebrow),.precision-description{color:#405a6c}
+.clean-service-overlay{background:linear-gradient(180deg,rgba(8,39,61,.08) 0%,rgba(8,39,61,.9) 100%)}
+.clean-service-card{border-radius:2px}
+.clean-service-cta{border-radius:2px;background:#fff;color:var(--daas-navy)}
+.precision-section{background:#f7fafc}
+.concept-disclaimer{background:var(--daas-pale)}
+.disclaimer-inner h2{color:var(--daas-navy)}
+@media(max-width:760px){
+ .site-header{height:76px}
+ .hero-powerwash{height:auto;min-height:590px}
+ .hero-powerwash .hero-inner{width:calc(100% - 40px);padding-top:65px;padding-bottom:70px}
+ .hero-powerwash .hero-copy{width:100%}
+ .hero-powerwash h1{font-size:clamp(39px,9vw,56px);letter-spacing:.2px}
+ .hero-powerwash .hero-lead{font-size:18px;line-height:1.45}
+ .hero-powerwash .hero-actions{flex-wrap:wrap}
+ .hero-powerwash .button{height:50px;min-height:50px;font-size:12px;padding:0 15px}
+ .proof-strip-floating{padding:20px 0}
+}
+@media(max-width:420px){
+ .hero-powerwash{min-height:560px}
+ .hero-powerwash .hero-actions{flex-direction:column;align-items:flex-start}
+ .hero-powerwash .hero-location-button,.hero-powerwash .hero-quote-button{width:100%;max-width:280px}
+}
