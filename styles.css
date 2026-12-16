@@ -214,3 +214,29 @@
  .hero-powerwash .hero-actions{flex-direction:column;align-items:flex-start}
  .hero-powerwash .hero-location-button,.hero-powerwash .hero-quote-button{width:100%;max-width:280px}
 }
+
+
+/* Match the supplied live-site "Clean What Others Can't" section layout.
+   Keep the revised SEO copy and service descriptions unchanged. */
+.clean-services{background:#e9eff5;padding:76px 0 84px}
+.clean-services .container{width:min(1490px,calc(100% - 13.2%));max-width:none}
+.clean-services-heading{max-width:100%;margin:0 0 48px}
+.clean-services-heading .eyebrow{display:none}
+.clean-services-heading h2{font-family:var(--font-head);font-size:clamp(34px,3vw,48px);font-weight:400;letter-spacing:.2px;line-height:1.2;text-transform:uppercase;color:#123f5c;margin:0 0 28px}
+.clean-services-heading>p:last-child{max-width:100%;font-size:clamp(20px,2vw,34px);line-height:1.48;font-weight:400;color:#173f59;margin:0}
+.clean-services-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.clean-service-card{height:182px;min-height:182px;background:#354ff2;border:0;border-radius:0;box-shadow:none;color:#fff}
+.clean-service-card>img{display:none}
+.clean-service-card:after{display:none}
+.clean-service-overlay{padding:24px 25px;justify-content:center;background:#354ff2}
+.clean-service-icon{display:none}
+.clean-service-overlay h3{font-family:var(--font-head);font-size:clamp(17px,1.35vw,23px);font-weight:700;line-height:1.45;color:#fff;margin:0 0 8px}
+.clean-service-overlay p{font-size:15px;line-height:1.55;color:#fff;margin:0 0 12px;max-width:100%}
+.clean-service-overlay>span{display:inline-block;margin-top:0;color:#fff;font-size:13px;font-weight:700;border-bottom:1px solid #fff;padding-bottom:2px}
+.clean-service-cta{min-height:182px;height:182px;padding:24px 25px;background:#fff;border:0;border-radius:0;box-shadow:none;justify-content:center}
+.clean-service-cta .cta-kicker{font-size:10px;letter-spacing:1.3px;color:#354ff2;margin-bottom:8px}
+.clean-service-cta h3{font-family:var(--font-head);font-size:19px;line-height:1.35;color:#123f5c;margin:0 0 8px}
+.clean-service-cta p{font-size:14px;line-height:1.55;color:#34546a;margin:0 0 15px;max-width:100%}
+.clean-service-cta .button{min-height:44px;border-radius:0;background:#123f5c;border-color:#123f5c;color:#fff;font-size:12px;padding:0 18px}
+@media(max-width:900px){.clean-services .container{width:calc(100% - 8%)}.clean-services-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.clean-service-card,.clean-service-cta{height:190px;min-height:190px}.clean-services-heading>p:last-child{font-size:23px}}
+@media(max-width:600px){.clean-services{padding:56px 0 62px}.clean-services .container{width:calc(100% - 36px)}.clean-services-heading{margin-bottom:28px}.clean-services-heading h2{font-size:30px;margin-bottom:17px}.clean-services-heading>p:last-child{font-size:17px;line-height:1.55}.clean-services-grid{grid-template-columns:1fr;gap:14px}.clean-service-card,.clean-service-cta{height:auto;min-height:165px}.clean-service-overlay{padding:22px}.clean-service-overlay h3{font-size:19px}.clean-service-overlay p{font-size:14px}.clean-service-cta{padding:22px}}
