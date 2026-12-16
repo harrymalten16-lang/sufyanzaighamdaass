@@ -266,7 +266,7 @@
 
 /* Case studies section placed immediately above FAQs */
 .case-studies{background:#f7f9fb;padding:82px 0 76px}
-.case-studies-container{width:min(1030px,calc(100% - 12%));max-width:none}
+.case-studies-container{width:min(1490px,calc(100% - 13.2%));max-width:none}
 .case-studies-heading{max-width:650px;margin:0 0 52px}
 .case-studies-heading h2{font-family:var(--font-head);font-size:clamp(38px,3.6vw,48px);font-weight:800;line-height:1.08;letter-spacing:-1.1px;color:#172b70;margin:0 0 22px}
 .case-studies-heading p{font-size:19px;line-height:1.55;color:#5c6873;margin:0;max-width:560px}
