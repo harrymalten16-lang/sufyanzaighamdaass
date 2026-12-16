@@ -288,3 +288,19 @@
 .case-note{font-size:11px;line-height:1.5;color:#75818a;margin:18px 0 0}
 @media(max-width:800px){.case-studies-container{width:calc(100% - 8%)}.case-feature{grid-template-columns:1fr}.case-feature-image,.case-feature-image img{min-height:250px;height:250px}.case-feature-copy{padding:26px}.case-card-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.case-studies{padding:58px 0 62px}.case-studies-container{width:calc(100% - 36px)}.case-studies-heading{margin-bottom:30px}.case-studies-heading h2{font-size:35px}.case-studies-heading p{font-size:16px}.case-feature-image,.case-feature-image img{min-height:210px;height:210px}.case-feature-copy{padding:22px}.case-card-grid{grid-template-columns:1fr;gap:12px}.case-card{min-height:190px}}
+
+
+/* Company logo grid for the internal USA page concept */
+.who-we-serve{padding:78px 0 88px;background:#f7f9fb}
+.who-serve-heading{margin:0 0 48px}
+.who-serve-heading .eyebrow{margin:0 0 10px;color:#354ff2;font-size:11px;font-weight:800;letter-spacing:1.5px}
+.who-serve-heading h2{margin:0;color:#172b70;font-family:var(--font-head);font-size:clamp(38px,4vw,58px);font-weight:800;line-height:1.1;letter-spacing:-1.8px}
+.who-serve-logo-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.who-serve-logo-grid .who-serve-card{height:124px;min-width:0;padding:20px 18px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #d9dee5;border-radius:7px;box-shadow:0 2px 5px rgba(15,43,69,.025);transition:transform .2s ease,box-shadow .2s ease}
+.who-serve-logo-grid .who-serve-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(15,43,69,.08)}
+.client-logo{display:block;width:100%;max-width:225px;height:76px;overflow:visible}
+.hensel-logo{max-width:240px}
+.empower-logo{max-width:185px}
+.who-serve-note{margin:22px 0 0;color:#78838c;font-size:11px;line-height:1.55}
+@media(max-width:900px){.who-serve-logo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+@media(max-width:600px){.who-we-serve{padding:58px 0 64px}.who-serve-heading{margin-bottom:30px}.who-serve-heading h2{font-size:40px}.who-serve-logo-grid{gap:11px}.who-serve-logo-grid .who-serve-card{height:112px;padding:14px 9px}.client-logo{height:65px}.who-serve-note{font-size:10px}}
