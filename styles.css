@@ -327,3 +327,9 @@
 .why-choose-link span{font-size:17px}
 @media(max-width:900px){.why-choose-grid{grid-template-columns:1fr 1fr}.why-choose-footer{align-items:flex-start;flex-direction:column}}
 @media(max-width:600px){.why-choose-grid{grid-template-columns:1fr}.why-choose-card{min-height:0;padding:26px 23px}.why-choose-heading h2{font-size:39px}.why-choose-footer{padding:22px}.why-choose-footer p{font-size:15px}}
+
+
+/* Keep every page section aligned to one shared content width */
+.container{width:min(1490px,calc(100% - 13.2%));margin-inline:auto}
+@media(max-width:900px){.container{width:calc(100% - 8%)}}
+@media(max-width:600px){.container{width:calc(100% - 36px)}}
